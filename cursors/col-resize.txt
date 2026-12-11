@@ -9,7 +9,7 @@ frame
 ..##M##..#HiS#..##M##...
 .##HiM####HiS####HiM##..
 ##HiiMHHHHMiMHHHHMiiM##.
-#MiiiiiiiiiiiiiiiiiiiM#.
+#MiiiiSSSSiiiSSSSiiiSM#.
 ##MiiMSSSSMiMSSSSMiiS##.
 .##MiS####HiS####MiS##..
 ..##M##..#HiS#..##M##...
